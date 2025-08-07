@@ -1,0 +1,30 @@
+{
+  "company_id": 1,
+  "meter_group": "sms_group",
+  "meter_keys": [
+    {
+      "uid": "",
+      "name": "",
+      "meter_group": "sms_group",
+      "meter_key": "outbound_key",
+      "status": "",
+      "aggregation": "sum",
+      "aggregate_on": "outbound_message_count",
+      "group_by": [
+        "phone_no"
+      ],
+      "service_uid": "9573d831-3f68-42df-9cc8-2f8e17bbcb07"
+    }
+  ],
+  "requested_at": 1662745526,
+  "begin_at": "1969-12-30T12:13:21-08:00",
+  "end_at": "2022-10-09T10:45:26.877055-07:00",
+  "attempt": 0
+}
+
+/*
+
+SELECT time_bucket('1 hour', time) as bucket, external_customer_id , attributes#>>'{phone_no}' phone_no ,
+sum((attributes->>'outbound_message_count')::double precision) FROM usages WHERE
+company_id = 1 and meter_group = 'sms_group' and time >= "1969-12-30T12:13:21-08:00" and time < "2022-10-09T10:45:26.877055-07:00" GROUP BY bucket,
+external_customer_id ,phone_no*/

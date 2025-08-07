@@ -1,0 +1,11 @@
+{"billing_sequence":1,
+  "billing_schedule_uid":"dhjdhjd",
+  "schedule_type":"billingScheduleWithCustomerPlan",
+  "billing_start_date":"2022-09-01T00:00:00-00:00",
+  "billing_end_date":"2022-10-01T00:00:00-00:00",
+  "customer_plan_id":"3e150012-11d3-4f42-9896-5c230c964f51",
+  "customer_id":"f87dfb5f-f40a-44d9-8258-48b520f2d490",
+  "external_customer_id":"DEMO-677GHY788",
+  "company_id":1
+}
+
